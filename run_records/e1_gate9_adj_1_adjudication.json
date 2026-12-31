@@ -1,0 +1,627 @@
+{
+ "attempt_sha256": "0562648370D08A4400B196A8A674666D8E0385A8010A81EF0E2645039F4886BE",
+ "catalogue": "E1_LINKAGE_CHECKS_v1",
+ "checks": [
+  {
+   "blocked_by": null,
+   "id": "C01",
+   "order": 1,
+   "result": "MET",
+   "title": "the capture is an object of exactly its six fields",
+   "values": {},
+   "why": "six fields"
+  },
+  {
+   "blocked_by": null,
+   "id": "C02",
+   "order": 2,
+   "result": "MET",
+   "title": "the capture is marked complete",
+   "values": {},
+   "why": "complete is True"
+  },
+  {
+   "blocked_by": null,
+   "id": "C03",
+   "order": 3,
+   "result": "MET",
+   "title": "every process record is valid",
+   "values": {
+    "n": 203
+   },
+   "why": "valid records"
+  },
+  {
+   "blocked_by": null,
+   "id": "C04",
+   "order": 4,
+   "result": "MET",
+   "title": "no pid is listed twice",
+   "values": {
+    "repeated": []
+   },
+   "why": "each pid once"
+  },
+  {
+   "blocked_by": null,
+   "id": "C05",
+   "order": 5,
+   "result": "MET",
+   "title": "the reader's own pair is identified by the snapshot",
+   "values": {
+    "own": [
+     5392,
+     16748
+    ]
+   },
+   "why": "identified"
+  },
+  {
+   "blocked_by": null,
+   "id": "C06",
+   "order": 6,
+   "result": "MET",
+   "title": "every watched process's fields were read",
+   "values": {
+    "unread": [],
+    "watched": [
+     1332,
+     2136,
+     5856,
+     8936,
+     14208
+    ]
+   },
+   "why": "all read"
+  },
+  {
+   "blocked_by": null,
+   "id": "C07",
+   "order": 7,
+   "result": "MET",
+   "title": "no watched identity changed between its two reads",
+   "values": {
+    "moved": []
+   },
+   "why": "each read twice equal"
+  },
+  {
+   "blocked_by": null,
+   "id": "R08",
+   "order": 8,
+   "result": "MET",
+   "title": "launch_job's answer is a MADE request",
+   "values": {
+    "kind": "MADE"
+   },
+   "why": "MADE"
+  },
+  {
+   "blocked_by": null,
+   "id": "R09",
+   "order": 9,
+   "result": "MET",
+   "title": "the request's instance GUID and token are well-formed",
+   "values": {
+    "instance": "{INSTANCE}"
+   },
+   "why": "well-formed"
+  },
+  {
+   "blocked_by": null,
+   "id": "R10",
+   "order": 10,
+   "result": "MET",
+   "title": "the instances listed right after Run are exactly [G]",
+   "values": {
+    "listed": [
+     "{INSTANCE}"
+    ]
+   },
+   "why": "listed ['{INSTANCE}']"
+  },
+  {
+   "blocked_by": null,
+   "id": "I11",
+   "order": 11,
+   "result": "MET",
+   "title": "the task's running instances were read at the capture",
+   "values": {
+    "instances": [
+     "{INSTANCE}"
+    ]
+   },
+   "why": "read"
+  },
+  {
+   "blocked_by": null,
+   "id": "I12",
+   "order": 12,
+   "result": "MET",
+   "title": "an instance was running at the capture",
+   "values": {},
+   "why": "1 listed"
+  },
+  {
+   "blocked_by": null,
+   "id": "I13",
+   "order": 13,
+   "result": "MET",
+   "title": "the running instances are exactly [G]",
+   "values": {
+    "instances": [
+     "{INSTANCE}"
+    ]
+   },
+   "why": "running ['{INSTANCE}']"
+  },
+  {
+   "blocked_by": null,
+   "id": "T14",
+   "order": 14,
+   "result": "MET",
+   "title": "exactly one read process carries the token",
+   "values": {
+    "carriers": [
+     2136
+    ]
+   },
+   "why": "1 carrier(s)"
+  },
+  {
+   "blocked_by": null,
+   "id": "Q15",
+   "order": 15,
+   "result": "MET",
+   "title": "the carrier Q is the expanded action",
+   "values": {
+    "cmdline": [
+     "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+     "-NoProfile",
+     "-NonInteractive",
+     "-WindowStyle",
+     "Hidden",
+     "-ExecutionPolicy",
+     "Bypass",
+     "-File",
+     "RUN_FOLDER\\start.ps1",
+     "TOKEN"
+    ],
+    "exe": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "name": "powershell.exe",
+    "pid": 2136
+   },
+   "why": "the expanded action"
+  },
+  {
+   "blocked_by": null,
+   "id": "Q16",
+   "order": 16,
+   "result": "MET",
+   "title": "Q has exactly one Python child A",
+   "values": {
+    "children": [
+     14208
+    ]
+   },
+   "why": "1 Python child(ren)"
+  },
+  {
+   "blocked_by": null,
+   "id": "A17",
+   "order": 17,
+   "result": "MET",
+   "title": "A is the signed launcher running start.ps1's command in the root",
+   "values": {
+    "cmdline": [
+     "ENVIRONMENT_FOLDER\\Scripts\\python.exe",
+     "-B",
+     "run_queue.py",
+     "--matrix",
+     "matrix.json",
+     "--approval",
+     "approval.json"
+    ],
+    "cwd": "RUN_FOLDER",
+    "exe": "ENVIRONMENT_FOLDER\\Scripts\\python.exe",
+    "pid": 14208
+   },
+   "why": "start.ps1's command in the root"
+  },
+  {
+   "blocked_by": null,
+   "id": "A18",
+   "order": 18,
+   "result": "MET",
+   "title": "A has exactly one Python child B",
+   "values": {
+    "children": [
+     1332
+    ]
+   },
+   "why": "1 Python child(ren)"
+  },
+  {
+   "blocked_by": null,
+   "id": "B19",
+   "order": 19,
+   "result": "MET",
+   "title": "B is the derived interpreter running the runner in the root",
+   "values": {
+    "cmdline": [
+     "PYTHON_FOLDER\\python.exe",
+     "-B",
+     "run_queue.py",
+     "--matrix",
+     "matrix.json",
+     "--approval",
+     "approval.json"
+    ],
+    "cwd": "RUN_FOLDER",
+    "exe": "PYTHON_FOLDER\\python.exe",
+    "pid": 1332
+   },
+   "why": "the runner in the root"
+  },
+  {
+   "blocked_by": null,
+   "id": "Y20",
+   "order": 20,
+   "result": "MET",
+   "title": "CYCLE_SCOPE_v1: no recorded parent cycle passes through T(Q)",
+   "values": {
+    "ends": "a revisit of 1904",
+    "t_q": [
+     1332,
+     2136,
+     5856,
+     8936,
+     14208,
+     15472
+    ],
+    "walk": [
+     2820,
+     1904,
+     1832,
+     1576
+    ]
+   },
+   "why": "the walk above Q ends at a revisit of 1904"
+  },
+  {
+   "blocked_by": null,
+   "id": "F21",
+   "order": 21,
+   "result": "MET",
+   "title": "no other runner candidate for the root outside B's tree and A",
+   "values": {
+    "b_tree": [
+     1332,
+     5856,
+     8936
+    ],
+    "foreign": [],
+    "other_python": []
+   },
+   "why": "none"
+  },
+  {
+   "blocked_by": null,
+   "id": "D22",
+   "order": 22,
+   "result": "MET",
+   "title": "the lock and the status were read at the capture",
+   "values": {},
+   "why": "read"
+  },
+  {
+   "blocked_by": null,
+   "id": "D23",
+   "order": 23,
+   "result": "MET",
+   "title": "the lock's and the status's required fields have their types",
+   "values": {},
+   "why": "typed"
+  },
+  {
+   "blocked_by": null,
+   "id": "D24",
+   "order": 24,
+   "result": "MET",
+   "title": "the runner's records bind this job, B's pid, the approval, the run list, the root and the machine",
+   "values": {
+    "b_pid": 1332,
+    "differ": [],
+    "lock_pid": 1332
+   },
+   "why": "bound"
+  },
+  {
+   "blocked_by": null,
+   "id": "D25",
+   "order": 25,
+   "result": "MET",
+   "title": "the status at the capture is RUNNING",
+   "values": {},
+   "why": "status 'RUNNING'"
+  },
+  {
+   "blocked_by": null,
+   "id": "M26",
+   "order": 26,
+   "result": "MET",
+   "title": "every time is present, an integer and in range",
+   "values": {
+    "started": {
+     "lock": 134410551100000000,
+     "status": 134410551200000000
+    },
+    "times": {
+     "A": 134410551102199019,
+     "B": 134410551102259911,
+     "L": 134410551090000000,
+     "Q": 134410551098822607,
+     "R": 134410551090000000
+    }
+   },
+   "why": "present and in range"
+  },
+  {
+   "blocked_by": null,
+   "id": "M27",
+   "order": 27,
+   "result": "MET",
+   "title": "the creation order R <= Q <= A <= B holds",
+   "values": {},
+   "why": "R <= Q <= A <= B tested"
+  },
+  {
+   "blocked_by": null,
+   "id": "M28",
+   "order": 28,
+   "result": "MET",
+   "title": "the recorded starts follow B's creation within 600 s",
+   "values": {
+    "floor_b": 134410551100000000
+   },
+   "why": "within floor(B) and floor(B) + 600 s tested"
+  },
+  {
+   "blocked_by": null,
+   "id": "M29",
+   "order": 29,
+   "result": "MET",
+   "title": "R and L are whole seconds and the screen's bounds are in range",
+   "values": {},
+   "why": "the screen's form tested"
+  },
+  {
+   "blocked_by": null,
+   "id": "M30",
+   "order": 30,
+   "result": "MET",
+   "title": "the declared +/-1 s screen is consistent on (R, L, B's creation)",
+   "values": {},
+   "why": "consistent: True"
+  },
+  {
+   "blocked_by": null,
+   "id": "X31",
+   "order": 31,
+   "result": "MET",
+   "title": "the adapter found no conflict of its own",
+   "values": {
+    "conflicts": []
+   },
+   "why": "none"
+  },
+  {
+   "blocked_by": null,
+   "id": "X32",
+   "order": 32,
+   "result": "MET",
+   "title": "launch_job confirmed a RUNNING start (exit 0 and the lock PID line)",
+   "values": {
+    "confirmed_pid": 1332,
+    "exit": 0,
+    "kind": "MADE"
+   },
+   "why": "exit 0, confirmed PID 1332"
+  }
+ ],
+ "derived": {
+  "classifier_r3": {
+   "status": "ESTABLISHED",
+   "why": "request -> instance {INSTANCE} -> Q 2136 (the token's only carrier, the expanded action) -> A 14208 -> B 1332 (the lock's pid, the expected interpreter), RUNNING with the signed approval and the run list; correlation evidence under the stated assumptions"
+  },
+  "status": "ESTABLISHED",
+  "why": "request -> instance -> Q (the token's only carrier) -> A -> B (the lock's pid), every corrected check MET; correlation evidence under the stated limits"
+ },
+ "evidence": {
+  "c1_stderr.bin": {
+   "bytes": 0,
+   "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  "c1_stdout.bin": {
+   "bytes": 29690,
+   "sha256": "36A193BB643D8F6996CB623016DBA40DB5790D9EAD7B419350233883EFD4D9AC"
+  },
+  "c2a_stderr.bin": {
+   "bytes": 0,
+   "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  "c2a_stdout.bin": {
+   "bytes": 801,
+   "sha256": "C6A5AF863BD74C308E2B9FB7FC712FBCD4A3C0F93D436FAF9EE223D2A03AC0F3"
+  },
+  "c2b_stderr.bin": {
+   "bytes": 0,
+   "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  "c2b_stdout.bin": {
+   "bytes": 801,
+   "sha256": "B0B5378CB780E4F2C6B994722CB209E89123B9B1F11E7F561FD0792AC5ED255D"
+  },
+  "cache_f.json": {
+   "bytes": 1906,
+   "sha256": "E9068A5ED51CD986FD1B29A0B681E6A48CD6970C63B67333C35685A018E7DA50"
+  },
+  "f1_digests.json": {
+   "bytes": 1067,
+   "sha256": "851C0F16302B13428ABD464D6F8B4D22DB05B8B5FD92D940940643C2D2DA9E93"
+  },
+  "f1_findings.json": {
+   "bytes": 537,
+   "sha256": "566F3F07B28B00187ECF27D062CE9F4F8A9C193779EA8F7F54B07B4E6757F928"
+  },
+  "f1_root_inventory.csv": {
+   "bytes": 846012,
+   "sha256": "D30B15BCD71135A4B398B9A0201A671B20F71FA3FD403C15AE618607754C2D41"
+  },
+  "f2_tools_findings.json": {
+   "bytes": 3,
+   "sha256": "37517E5F3DC66819F61F5A7BB8ACE1921282415F10551D2DEFA5C3EB0985B570"
+  },
+  "l0_stderr.bin": {
+   "bytes": 0,
+   "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  "l0_stdout.bin": {
+   "bytes": 1552,
+   "sha256": "ECE09B5C2267116B289E58FB223EE07AEA7204959D1E2D0CA0B7C2E6D1F0D318"
+  },
+  "l_minus_1_report.json": {
+   "bytes": 28960,
+   "sha256": "F0B9CA75B65E934E74AC45EA66192EF679EAD796D4B8D702EADA4587F37E32BB"
+  },
+  "launch_attempt.json": {
+   "bytes": 66145,
+   "sha256": "0562648370D08A4400B196A8A674666D8E0385A8010A81EF0E2645039F4886BE"
+  },
+  "launch_record.json": {
+   "bytes": 9924,
+   "sha256": "B6712E2C3B8A9DCC0375736164DEDAAFC226E31523DF12A38DC70B29BD28F114"
+  },
+  "linkage_manifest.json": {
+   "bytes": 12317,
+   "sha256": "9F8BDCE49F9D1EAF7459870C7E56F658D51059AFACBDD779C832E0765DF94233"
+  },
+  "lock_text.txt": {
+   "bytes": 334,
+   "sha256": "075A9EC4DEF53AE7764E7EEEBD96291F075ADE46400CD03ABB1B8459A72E9DCE"
+  },
+  "log.jsonl": {
+   "bytes": 2985194,
+   "sha256": "D7CBAB986F3F7733F94D054C4A6780B5917E02EDE08BD4ACCCF3E3BD2C3D65DF"
+  },
+  "started.json": {
+   "bytes": 7116,
+   "sha256": "52983A83B0204069B0B657981880025E1210ACE0431A98BF9E137B3BABDE5BBD"
+  },
+  "summary.json": {
+   "bytes": 8993,
+   "sha256": "06FD1A07F4058D0EA14288507BD2CB47F25BB9872B12E6586CA87FED49A494F6"
+  },
+  "t_run_e1_g9.py": {
+   "bytes": 254222,
+   "sha256": "35216BC46B9C6C0A43EF4DE77B85C7ABAE42FCF68C52500ADCFA054FE4961882"
+  }
+ },
+ "identity": {
+  "A": {
+   "created": 134410551102199019,
+   "pid": 14208
+  },
+  "B": {
+   "created": 134410551102259911,
+   "pid": 1332
+  },
+  "Q": {
+   "created": 134410551098822607,
+   "pid": 2136
+  },
+  "instance": "{INSTANCE}",
+  "lock_pid": 1332,
+  "request_utc": "2026-12-06T18:25:09.0000000Z",
+  "runner_created_filetime": 134410551102259911,
+  "runner_pid": 1332,
+  "status_started": "2026-12-06 21:25:20",
+  "task_last_run_utc": "2026-12-06T18:25:09.0000000Z",
+  "token": "TOKEN"
+ },
+ "launch_record_sha256": "B6712E2C3B8A9DCC0375736164DEDAAFC226E31523DF12A38DC70B29BD28F114",
+ "launch_records": "e1_gate9_l_1",
+ "launch_records_list_sha256": "8E200AEAEC46FF50BCE5D732F625A0E2A7A53FD7644D1D320246632EC73A5DC5",
+ "limits": [
+  "The request token N is correlation evidence, not authentication.",
+  "The snapshot is one Toolhelp32 call followed by sequential reads, not an atomic view.",
+  "Only watched processes' (Python and PowerShell) command lines are read; a token elsewhere is not seen.",
+  "The identity checks show stability only for watched processes with paired lifetime readings, not for every snapshot process or any ancestor.",
+  "The processes above Q are unidentified; the cause of a recorded cycle among them is not established.",
+  "This record changes no earlier record: l_1, its launch record and the original AMBIGUOUS stay as written.",
+  "It establishes no scientific result; E1's outputs remain unverified until the post-run verification."
+ ],
+ "manifest_sha256": "9F8BDCE49F9D1EAF7459870C7E56F658D51059AFACBDD779C832E0765DF94233",
+ "observations": {
+  "above_q": {
+   "ends": "a revisit of 1904",
+   "walk": [
+    2820,
+    1904,
+    1832,
+    1576
+   ]
+  },
+  "engine_pid_context": "2136"
+ },
+ "original": {
+  "classifier": "linkage r2",
+  "cycle": {
+   "result": "CONFLICT",
+   "revisit": 1904,
+   "rule": "linkage r2, lines 178-183: B's whole recorded ancestry; any revisit is a cycle",
+   "walk": [
+    1332,
+    14208,
+    2136,
+    2820,
+    1904,
+    1832,
+    1576
+   ]
+  },
+  "evidence": {
+   "carriers": [
+    2136
+   ]
+  },
+  "final": "AMBIGUOUS",
+  "final_why": "the parent links form a cycle",
+  "reproduced": {
+   "attempt_identical": true,
+   "classify_calls": 1,
+   "manifest_identical": true,
+   "record_identical": true,
+   "status_and_why_identical": true
+  },
+  "status": "AMBIGUOUS",
+  "why": "the parent links form a cycle"
+ },
+ "rule_correction": {
+  "id": "CYCLE_SCOPE_v1",
+  "review": "the internal reviewer: reviews of the rule correction, 7 Dec 2026 (internal review record, not released)",
+  "text": "Q, A and B are identified exactly as linkage r2 identifies them. T(Q) is Q and every snapshot process whose recorded parent links lead down to Q. The link is AMBIGUOUS when the walk of recorded parent links upward from Q's parent reaches a member of T(Q). A walk ending at pid 0, at a parent absent from the snapshot, or in a cycle with no member of T(Q) is an observation only; no process above Q is taken as a live parent identity from a matching numeric pid. Every other condition of linkage r2 is unchanged, in r2's order."
+ },
+ "schema": "E1_LINKAGE_ADJUDICATION_v1",
+ "tools": {
+  "adjudicator": "516136CD9993F3FAE8F7D60205FD839552297A6D12CA959B7E345EEDE110843D",
+  "capture reader C1 r3": "284B1DD671F86016AE047F8BBBD978391A9C961DB1AC1E7993913181F0A33FC3",
+  "launch_job v7": "1EBB531D9405AE71DDB7EDF78196B1643BAA58F991D2282F8EB10E09779C3B59",
+  "linkage r2": "94C779F64D913F1B438DE8DF41D11CD5C12BCDEFA912547BB6CED5754C666A9B",
+  "linkage r3": "5B5D1DAF9E4D518D0BE33ACAE86D8D79C7BD1A57813E432E4927E84B887FF55E",
+  "live adapter r3": "3FB0AABDB30F748FD076EE3F11EF706141693B244619BF5D4529B22B9AC68CD1",
+  "recipe r8": "E42B1D4227237E1EBF14CFD9BAB518BB2553B5B408518C3F43FFC5D44C4AD60E",
+  "signed approval": "AB92E4C0BD29D56F4EC5F15311BDAFACCEFE9437159011C8D7B1B848E2F46A23"
+ },
+ "what": "E1 gate 9: the reviewed linkage adjudication of the saved launch capture (Paper 1)"
+}
