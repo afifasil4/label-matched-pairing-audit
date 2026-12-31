@@ -1,0 +1,35 @@
+# Citation metadata for this code package (Citation File Format 1.2.0).
+cff-version: 1.2.0
+message: "Please cite this package and, once it is published, the article named in its title."
+type: software
+title: 'Code for "Label Leakage in Multimodal Mammography–Ultrasound Fusion: A Controlled Audit of Label-Matched Cross-Patient Test Pairing"'
+version: "0.19"
+date-released: 2026-12-31
+doi: 10.5281/zenodo.25825091
+repository-code: "https://github.com/afifasil4/label-matched-pairing-audit"
+license: MIT
+authors:
+  - given-names: Ashenafi Fasil
+    family-names: Kebede
+    affiliation: "Department of Computer Science and Engineering, Adama Science and Technology University, Adama, Ethiopia; Department of Software Engineering, Jimma University, Jimma, Ethiopia"
+    orcid: "https://orcid.org/0009-0000-9063-1428"
+  - given-names: Worku Jifara
+    family-names: Sori
+    affiliation: "Department of Computer Science and Engineering, Adama Science and Technology University, Adama, Ethiopia"
+  - given-names: Teklu Urgessa
+    family-names: Abebe
+    affiliation: "Department of Computer Science and Engineering, Adama Science and Technology University, Adama, Ethiopia"
+abstract: >-
+  Source code of a controlled audit of label-matched cross-patient test pairing in mammography–ultrasound fusion:
+  data preparation, model training, the fixed-model re-pairing test, cross-evaluation, the partner-only control,
+  partial label matching, a replication with a second ultrasound dataset, and a stand-alone re-pairing audit tool.
+  No images, patient data, trained weights or per-image scores are included.
+keywords:
+  - breast ultrasound
+  - cross-patient pairing
+  - data leakage
+  - mammography
+  - model evaluation
+  - multimodal deep learning
+  - reproducibility
+  - shortcut learning

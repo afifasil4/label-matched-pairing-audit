@@ -1,0 +1,12 @@
+# A proposal for a new environment, not a record of a run: see REQUIREMENTS.md and RECORDED_ENVIRONMENTS.md.
+torch==2.9.1
+torchvision
+timm
+numpy>=2.0  # src/evaluation/fusion_v2_metrics.py uses numpy.trapezoid
+pandas
+scipy
+scikit-learn
+Pillow
+opencv-python
+matplotlib
+pydicom
